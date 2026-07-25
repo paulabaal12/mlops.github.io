@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html class="light" lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Tareas - MLE/MLOPS</title>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@600;700&family=Inter:wght@400;500&family=Geist&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+    tailwind.config = {
+        theme: {
+            extend: {
+                colors: {
+                    "primary": "#131b2e", "on-primary": "#ffffff", "primary-container": "#0d1c2d",
+                    "secondary": "#00668a", "secondary-container": "#40c2fd",
+                    "on-secondary-container": "#004d6a", "secondary-fixed": "#c4e7ff",
+                    "on-secondary-fixed": "#001e2c", "background": "#f7f9fb",
+                    "surface-container-low": "#f2f4f6", "surface-container-high": "#e6e8ea",
+                    "on-surface": "#191c1e", "on-surface-variant": "#45464d", "outline-variant": "#c6c6cd",
+                },
+                borderRadius: { "DEFAULT": "0.125rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" },
+                fontFamily: {
+                    "headline": ["Hanken Grotesk", "sans-serif"], "body": ["Inter", "sans-serif"], "code": ["Geist", "monospace"],
+                },
+            },
+        },
+    }
+</script>
+<style>
+    .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+    .technical-grid { background-image: radial-gradient(circle, #e2e8f0 1px, transparent 1px); background-size: 24px 24px; }
+</style>
+</head>
+<body class="bg-background text-on-surface font-body selection:bg-secondary-fixed">
+<nav class="bg-primary fixed top-0 left-0 w-full z-50 border-b border-outline-variant">
+<div class="flex justify-between items-center w-full px-6 py-4 max-w-[1280px] mx-auto">
+<a href="index.html" class="font-headline text-2xl font-bold text-on-primary">MLE/MLOPS</a>
+<div class="hidden md:flex items-center gap-8 text-base">
+<a class="text-on-primary/80 hover:text-on-primary transition-colors" href="proyectos.html">Proyectos</a>
+<a class="text-on-primary/80 hover:text-on-primary transition-colors" href="laboratorios.html">Laboratorios</a>
+<a class="text-on-primary/80 hover:text-on-primary transition-colors" href="casos_estudio.html">Casos de Estudio</a>
+<a class="text-on-primary/80 hover:text-on-primary transition-colors" href="talleres.html">Talleres</a>
+<a class="text-on-primary font-bold transition-colors" href="tareas.html">Tareas</a>
+</div>
+</div>
+</nav>
+<main class="pt-20">
+<section class="technical-grid px-6 py-16 border-b border-outline-variant">
+<div class="max-w-[1280px] mx-auto">
+<div class="inline-block px-3 py-1 bg-secondary-fixed text-on-secondary-fixed rounded-full font-code text-sm mb-6">MLOPS-TASK</div>
+<div class="flex items-center gap-4 mb-4">
+<span class="material-symbols-outlined text-5xl text-secondary" style="font-variation-settings: 'FILL' 1;">assignment</span>
+<h1 class="font-headline text-4xl md:text-5xl font-bold text-primary leading-tight">Tareas</h1>
+</div>
+<p class="text-on-surface-variant max-w-2xl text-lg">Entregas individuales y grupales asignadas a lo largo del curso.</p>
+</div>
+</section>
+<section class="max-w-[1280px] mx-auto px-6 py-16"><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+<a href="https://uvggt-my.sharepoint.com/:w:/r/personal/bar22764_uvg_edu_gt/Documents/Fiebre%20del%20oro%20en%20California.docx?d=w5573300055cb41398364e2d185134678&csf=1&web=1&e=RLVC5p" target="_blank" rel="noopener noreferrer" class="bg-white border border-outline-variant rounded-xl p-6 flex flex-col hover:border-secondary-container hover:shadow-xl hover:shadow-primary/5 transition-all">
+<div class="flex items-center justify-between mb-4">
+<span class="material-symbols-outlined text-3xl text-secondary">description</span>
+<span class="font-code text-xs text-secondary bg-surface-container-low px-2 py-1 rounded">WORD ONLINE</span>
+</div>
+<h3 class="font-headline text-xl font-semibold mb-2">Tarea 1</h3>
+<p class="text-on-surface-variant text-sm mb-6">Fiebre del Oro en California</p>
+<span class="mt-auto flex items-center text-secondary font-bold gap-2">Abrir documento<span class="material-symbols-outlined">arrow_forward</span></span>
+</a>
+<a href="https://uvggt-my.sharepoint.com/:w:/r/personal/cal22272_uvg_edu_gt/Documents/ML-Tarea2.docx?d=w99b3133ce4cd4127a69756535f3cfc10&csf=1&web=1&e=bm00a0" target="_blank" rel="noopener noreferrer" class="bg-white border border-outline-variant rounded-xl p-6 flex flex-col hover:border-secondary-container hover:shadow-xl hover:shadow-primary/5 transition-all">
+<div class="flex items-center justify-between mb-4">
+<span class="material-symbols-outlined text-3xl text-secondary">description</span>
+<span class="font-code text-xs text-secondary bg-surface-container-low px-2 py-1 rounded">WORD ONLINE</span>
+</div>
+<h3 class="font-headline text-xl font-semibold mb-2">Tarea 2</h3>
+<p class="text-on-surface-variant text-sm mb-6">Roles en proyectos de Machine Learning</p>
+<span class="mt-auto flex items-center text-secondary font-bold gap-2">Abrir documento<span class="material-symbols-outlined">arrow_forward</span></span>
+</a>
+<a href="https://uvggt-my.sharepoint.com/:w:/r/personal/cal22272_uvg_edu_gt/Documents/ML_Tarea3.docx?d=w257a0f2a7ba84ec3b2671fba8e5e7554&csf=1&web=1&e=yRMMlI" target="_blank" rel="noopener noreferrer" class="bg-white border border-outline-variant rounded-xl p-6 flex flex-col hover:border-secondary-container hover:shadow-xl hover:shadow-primary/5 transition-all">
+<div class="flex items-center justify-between mb-4">
+<span class="material-symbols-outlined text-3xl text-secondary">description</span>
+<span class="font-code text-xs text-secondary bg-surface-container-low px-2 py-1 rounded">WORD ONLINE</span>
+</div>
+<h3 class="font-headline text-xl font-semibold mb-2">Tarea 3</h3>
+<p class="text-on-surface-variant text-sm mb-6">Pipelines de Datos y sus diferentes capas</p>
+<span class="mt-auto flex items-center text-secondary font-bold gap-2">Abrir documento<span class="material-symbols-outlined">arrow_forward</span></span>
+</a>
+<a href="https://colab.research.google.com/drive/1LHZKFmQFvN7uBCzIYBpeezcVg8U03ju_?usp=sharing" target="_blank" rel="noopener noreferrer" class="bg-white border border-outline-variant rounded-xl p-6 flex flex-col hover:border-secondary-container hover:shadow-xl hover:shadow-primary/5 transition-all">
+<div class="flex items-center justify-between mb-4">
+<span class="material-symbols-outlined text-3xl text-secondary">code</span>
+<span class="font-code text-xs text-secondary bg-surface-container-low px-2 py-1 rounded">COLAB</span>
+</div>
+<h3 class="font-headline text-xl font-semibold mb-2">Ejercicio 1</h3>
+<p class="text-on-surface-variant text-sm mb-6">Análisis de Dataset</p>
+<span class="mt-auto flex items-center text-secondary font-bold gap-2">Abrir notebook<span class="material-symbols-outlined">arrow_forward</span></span>
+</a></div></section>
+</main>
+<footer class="bg-primary border-t border-outline-variant mt-20">
+<div class="w-full py-16 px-6 flex flex-col md:flex-row justify-between items-center max-w-[1280px] mx-auto text-on-primary text-sm gap-6">
+<div class="flex flex-col gap-2 items-center md:items-start">
+<p class="opacity-70">Sitio creado con GitHub Pages</p>
+</div>
+<div class="flex gap-8">
+<a class="text-on-primary/70 hover:text-secondary-fixed transition-colors" href="index.html">Inicio</a>
+<a class="text-on-primary/70 hover:text-secondary-fixed transition-colors" href="proyectos.html">Proyectos</a>
+<a class="text-on-primary/70 hover:text-secondary-fixed transition-colors" href="talleres.html">Talleres</a>
+</div>
+</div>
+</footer>
+</body>
+</html>
